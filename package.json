@@ -16,7 +16,7 @@
 		"node-osc": "9.1.1"
 	},
 	"devDependencies": {
-		"@companion-module/tools": "^2.9.0"
+		"@companion-module/tools": "^3.2.0"
 	},
 	"prettier": "@companion-module/tools/.prettierrc.json"
 }
